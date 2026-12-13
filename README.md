@@ -1,4 +1,4 @@
-# AI-Based Gait Analysis Using Computer Vision and Machine Learning
+# Data-Driven Gait Variability and Symmetry Analysis Using Sensors
 
 ## 1. Project Overview
 
