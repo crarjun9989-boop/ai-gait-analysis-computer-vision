@@ -1,4 +1,4 @@
-# ============================================================
+﻿# ============================================================
 # GAIT CLASSIFICATION APPLICATION
 # Data-Driven Gait Pattern Analysis Using Video
 #
@@ -49,35 +49,28 @@ SCRIPT_DIR = os.path.dirname(
     os.path.abspath(__file__)
 )
 
-ANALYSIS_DIR = os.path.dirname(
-    SCRIPT_DIR
-)
-
 PROJECT_ROOT = os.path.abspath(
     os.path.join(
-        ANALYSIS_DIR,
+        SCRIPT_DIR,
         ".."
     )
 )
 
 OUTPUT_DIR = os.path.join(
     PROJECT_ROOT,
-    "output"
+    "06_datasets_and_results"
 )
 
-CHAPTER4_DIR = os.path.join(
-    OUTPUT_DIR,
-    "chapter4_results"
-)
+CHAPTER4_DIR = OUTPUT_DIR
 
 CLUSTERING_DIR = os.path.join(
-    CHAPTER4_DIR,
-    "clustering"
+    PROJECT_ROOT,
+    "04_machine_learning_and_clustering"
 )
 
 MODEL_DIR = os.path.join(
-    CLUSTERING_DIR,
-    "models"
+    PROJECT_ROOT,
+    "08_trained_models"
 )
 
 CLASSIFICATION_OUTPUT_DIR = os.path.join(
@@ -166,29 +159,16 @@ def find_pose_model():
     possible_paths = [
 
         os.path.join(
-            SCRIPT_DIR,
-            "pose_landmarker_full.task"
-        ),
-
-        os.path.join(
-            SCRIPT_DIR,
-            "pose_landmarker_lite.task"
-        ),
-
-        os.path.join(
-            ANALYSIS_DIR,
+            PROJECT_ROOT,
+            "08_trained_models",
+            "mediapipe",
             "pose_landmarker_full.task"
         ),
 
         os.path.join(
             PROJECT_ROOT,
-            "models",
-            "pose_landmarker_full.task"
-        ),
-
-        os.path.join(
-            PROJECT_ROOT,
-            "models",
+            "08_trained_models",
+            "mediapipe",
             "pose_landmarker_lite.task"
         )
     ]
@@ -199,21 +179,7 @@ def find_pose_model():
 
             return path
 
-    for root, dirs, files in os.walk(PROJECT_ROOT):
-
-        for file in files:
-
-            if file.endswith(".task"):
-
-                if "pose_landmarker" in file.lower():
-
-                    return os.path.join(
-                        root,
-                        file
-                    )
-
     return None
-
 
 # ============================================================
 # LOAD K-MEANS MODEL AND SCALER
@@ -2419,7 +2385,7 @@ class GaitClassificationApp:
             for observation in observations:
 
                 output.append(
-                    f"• {observation}"
+                    f"â€¢ {observation}"
                 )
 
             output.append(
@@ -2723,3 +2689,4 @@ def main():
 if __name__ == "__main__":
 
     main()
+
