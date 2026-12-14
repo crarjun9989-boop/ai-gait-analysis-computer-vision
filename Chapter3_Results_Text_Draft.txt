@@ -1,0 +1,41 @@
+
+CHAPTER 3.4 KINEMATIC PARAMETER ANALYSIS
+----------------------------------------
+
+Joint Range of Motion Analysis:
+
+The calculated joint kinematic parameters demonstrated
+variation in lower-limb joint movements during gait.
+
+The joint with the highest observed range of motion was
+left_knee_angle, with a maximum ROM of
+176.26 degrees.
+
+
+Peak Angular Velocity Analysis:
+
+The maximum angular velocity occurred at
+Peak Angular Velocity (deg/s), reaching
+2487.09 degrees per second.
+
+This indicates the joint experienced the highest rotational
+movement demand during the gait cycle.
+
+
+Peak Angular Acceleration Analysis:
+
+The highest angular acceleration was observed at
+Peak Acceleration (pixel/s2), with a peak value of
+20989.60 degrees per second squared.
+
+These results describe the dynamic characteristics of
+lower-limb movement throughout walking.
+
+
+Overall Summary:
+
+The extracted kinematic parameters provide quantitative
+evidence of joint motion behaviour, movement velocity,
+and acceleration patterns during gait.
+These measurements contribute to the biomechanical
+characterisation of gait performance.

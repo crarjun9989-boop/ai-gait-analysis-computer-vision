@@ -1,0 +1,8 @@
+COMPUTER VISION GAIT CLASSIFICATION RESULT
+============================================================
+
+Video: cljrrfoy300083n6lkg3w8u4s.mp4
+Predicted Class: Normal Gait Pattern
+Confidence: 60.00%
+
+Note: This system is intended for research and gait-pattern analysis. The result is not a clinical diagnosis.

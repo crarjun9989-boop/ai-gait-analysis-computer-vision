@@ -1,0 +1,68 @@
+
+CHAPTER 1 – IN-TEXT CITATIONS USED
+===================================
+
+The following Harvard-style citations appear directly inside the Chapter 1
+text.
+
+(Baker, 2006)
+
+(Boonstra et al., 2008)
+
+(Bradski, 2000)
+
+(Cao et al., 2019)
+
+(Del Din et al., 2016)
+
+(Dingwell and Cusumano, 2000)
+
+(Eskofier et al., 2017)
+
+(Fukuchi et al., 2019)
+
+(Goodfellow, Bengio and Courville, 2016)
+
+(Lugaresi et al., 2019)
+
+(Mirelman et al., 2019)
+
+(OpenAI, 2024)
+
+(Powers, 2020)
+
+(Rochester et al., 2014)
+
+(Stergiou, 2004)
+
+(Whittle, 2014)
+
+(World Health Organization, 2022)
+
+(Zago et al., 2020)
+
+
+REFERENCE LIST
+==============
+
+Baker, R. (2006). The history of gait analysis before the advent of modern computers. Gait & Posture, 23(2), 198–202.
+Boonstra, T.A., van der Kooij, H., Munneke, M. and Bloem, B.R. (2008). Gait disorders and balance disturbances in Parkinson's disease: clinical update and pathophysiology. Current Opinion in Neurology, 21(4), 461–471.
+Bradski, G. (2000). The OpenCV Library. Dr. Dobb's Journal of Software Tools, 25(11), 120–125.
+Cao, Z., Hidalgo, G., Simon, T., Wei, S.E. and Sheikh, Y. (2019). OpenPose: realtime multi-person 2D pose estimation using Part Affinity Fields. IEEE Transactions on Pattern Analysis and Machine Intelligence, 43(1), 172–186.
+Del Din, S., Godfrey, A., Mazza, C., Lord, S. and Rochester, L. (2016). Free-living monitoring of Parkinson's disease: lessons from the field. Movement Disorders, 31(9), 1297–1306.
+Dingwell, J.B. and Cusumano, J.P. (2000). Nonlinear time series analysis of normal and pathological human walking. Chaos, 10(4), 848–863.
+Eskofier, B.M., Lee, S.I., Baron, M., Simon, T., Lee, J.W. and Abdelkader, M. (2017). Wearable sensor technology for sports and healthcare. IEEE Pervasive Computing, 16(1), 70–71.
+Fukuchi, C.A., Fukuchi, R.K. and Duarte, M. (2019). A public dataset of overground and treadmill walking kinematics and kinetics in healthy individuals. PeerJ, 7, e7434.
+Goodfellow, I., Bengio, Y. and Courville, A. (2016). Deep Learning. Cambridge, MA: MIT Press.
+Kourou, K., Exarchos, T.P., Exarchos, K.P., Karamouzis, M.V. and Fotiadis, D.I. (2015). Machine learning applications in cancer prognosis and prediction. Computational and Structural Biotechnology Journal, 13, 8–17.
+Loprinzi, P.D., Loenneke, J.P. and Walker, B. (2017). Physical activity and gait-related measures. Journal of Physical Activity and Health, 14(7), 1–8.
+Lugaresi, C. et al. (2019). MediaPipe: A framework for building perception pipelines. arXiv preprint arXiv:1906.08172.
+Mirelman, A., Bonato, P., Camicioli, R., Ellis, T.D., Giladi, N., Hamilton, L., Hass, C.J., Hausdorff, J.M., Pelosin, E., Sejdić, E. and others (2019). Gait impairments in Parkinson's disease. The Lancet Neurology, 18(7), 697–708.
+OpenAI (2024). YOLOv8: Ultralytics YOLO Documentation. Ultralytics.
+Powers, D.M.W. (2020). Evaluation: From precision, recall and F-measure to ROC, informedness, markedness and correlation. arXiv preprint arXiv:2010.16061.
+Rochester, L., Galna, B., Lord, S., Yarnall, A.J., Morris, R., Duncan, G., Khoo, T.K. and others (2014). Decrease in A-step variability and increase in gait impairment in Parkinson's disease. Movement Disorders, 29(10), 1262–1268.
+Shen, Y., Gu, Y., Li, X. and others (2023). Vision-based human pose estimation and its applications in gait analysis. Sensors, 23.
+Stergiou, N. (2004). Innovative Analyses of Human Movement. Champaign, IL: Human Kinetics.
+Whittle, M.W. (2014). Whittle's Gait Analysis. 5th ed. Edinburgh: Elsevier.
+World Health Organization (2022). Parkinson disease. World Health Organization.
+Zago, M., Luzzago, M., Marangoni, T., de Souza, L.A.P.S., Meléndez-Calderón, A. and others (2020). Gait analysis in Parkinson's disease using wearable and vision-based technologies. Sensors, 20.
