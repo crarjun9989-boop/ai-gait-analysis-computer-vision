@@ -1,0 +1,8 @@
+Analysis Component,Result
+Dataset Samples,334
+Features Used,14
+Optimal Clusters,5
+Silhouette Score,0.4634895236307004
+Davies-Bouldin Index,0.8340187035616762
+Calinski-Harabasz Index,148.76720757760694
+Best Algorithm,DBSCAN

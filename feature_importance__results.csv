@@ -1,0 +1,13 @@
+feature,importance
+left_knee_std,0.2382058365417259
+right_knee_std,0.1951961245609861
+right_knee_mean,0.11331144120756934
+left_knee_mean,0.10872265105808604
+com_y_mean,0.09153998673810548
+right_knee_acceleration_mean,0.049779145207049305
+left_knee_acceleration_mean,0.0462572318807094
+left_knee_velocity_mean,0.03903811237199325
+mean_step_width,0.03777614023013899
+std_step_width,0.034966500344737174
+right_knee_velocity_mean,0.028436124305629945
+com_x_mean,0.016770705553269042

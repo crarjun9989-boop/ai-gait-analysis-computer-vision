@@ -1,0 +1,15 @@
+Feature,Cluster Separation
+frames,8212.20631377551
+duration_seconds,253.64014319989633
+right_knee_mean,0.8165675854836318
+left_knee_mean,0.8159981699481182
+com_y_mean,0.6237469289946797
+left_knee_std,0.5652736475520702
+right_knee_std,0.5632656764639594
+com_x_mean,0.1427747737110872
+mean_step_width,0.06353441298271234
+std_step_width,0.03450664692084019
+left_knee_velocity_mean,0.008622245061201315
+right_knee_velocity_mean,0.008468909593122204
+left_knee_acceleration_mean,0.008198582935315321
+right_knee_acceleration_mean,0.008103117575021312
