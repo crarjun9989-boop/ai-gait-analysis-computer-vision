@@ -1,0 +1,21 @@
+CHAPTER 4 - ADVANCED CLUSTERING ANALYSIS
+==================================================
+
+Dataset Samples: 334
+Number of Features Used: 14
+
+Optimal K-Means Clusters: 5
+
+K-Means Evaluation Metrics
+                    Metric       Value
+0         Silhouette Score    0.463490
+1     Davies-Bouldin Index    0.834019
+2  Calinski-Harabasz Index  148.767208
+
+Algorithm Comparison
+                Algorithm  Silhouette Score  Davies Bouldin Index  Calinski Harabasz Index
+0            Hierarchical          0.451148              0.903058               141.941621
+1                  DBSCAN          0.682076              0.502022               246.651483
+2  Gaussian Mixture Model          0.254382              1.671312                78.960904
+
+Best Algorithm: DBSCAN

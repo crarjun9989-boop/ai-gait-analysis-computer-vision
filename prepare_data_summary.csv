@@ -1,0 +1,11 @@
+Parameter,Value
+Original gait rows,3123.0
+Clean gait rows,3123.0
+Original event rows,264.0
+Clean event rows,264.0
+Estimated FPS,29.93
+Video duration (s),104.3
+Start frame,0.0
+End frame,3129.0
+Heel strike events,264.0
+Toe off events,0.0

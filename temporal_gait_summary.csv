@@ -1,0 +1,16 @@
+Parameter,Value
+Mean Gait Cycle Duration,0.3584283903675539
+Mean Stride Duration,0.3584283903675539
+Mean Step Duration,0.17921419518377696
+Mean Cadence,inf
+Mean Stance Time,0.21505703422053232
+Mean Swing Time,0.14337135614702154
+Mean Double Support,0.035842839036755385
+Mean Single Support,0.2867427122940431
+Stride Variability SD,0.2740774900889131
+Step Variability SD,0.13703874504445654
+Stride CV (%),76.46645674687143
+Step CV (%),76.46645674687143
+Left Events,132.0
+Right Events,131.0
+Temporal Symmetry Index (%),11.649133372226474

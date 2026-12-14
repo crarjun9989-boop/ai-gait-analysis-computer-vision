@@ -1,0 +1,33 @@
+CHAPTER 4 RESULTS AND DISCUSSION SUMMARY
+============================================================
+
+The final gait dataset contained 334 walking samples.
+
+A total of 14 gait features were used for clustering analysis.
+
+K-Means analysis identified 5 distinct gait clusters.
+
+Cluster validation produced the following results:
+
+                    Metric       Value
+0         Silhouette Score    0.463490
+1     Davies-Bouldin Index    0.834019
+2  Calinski-Harabasz Index  148.767208
+
+The clustering algorithm comparison showed:
+
+                Algorithm  Silhouette Score  Davies Bouldin Index  Calinski Harabasz Index
+0            Hierarchical          0.451148              0.903058               141.941621
+1                  DBSCAN          0.682076              0.502022               246.651483
+2  Gaussian Mixture Model          0.254382              1.671312                78.960904
+
+The best performing clustering method based on silhouette score was DBSCAN.
+
+Cluster characteristics:
+
+   Cluster  Samples  Average Duration  Knee Motion Mean  Knee Velocity  Knee Acceleration  Step Width     COM X     COM Y
+0        0      180        120.767235          0.663315       0.002113           0.002021    0.052350  0.504695  0.505152
+1        1       10        136.631453          1.264483       0.005498           0.006144    0.107946  0.531035  0.958960
+2        2       31        312.879233          0.759974       0.010659           0.010171    0.044411  0.627759  0.600333
+3        3       49        371.712952          0.448200       0.004066           0.004987    0.058928  0.524481  0.335213
+4        4       64        118.072809          0.641269       0.009585           0.009003    0.069087  0.484984  0.483061
